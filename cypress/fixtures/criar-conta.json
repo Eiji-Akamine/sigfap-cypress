@@ -1,9 +1,9 @@
 {
-  "nome": "João Neves Teste",
+  "nome": "Laura Rodrigues Teste",
   "dataNascimento": "15/04/1987",
-  "sexo": "Masculino",
-  "email": "joao.neves@sig.com",
-  "cpf": "30696436043",
-  "senha": "@Dev12345",
-  "senhaConfirmar": "@Dev12345"
+  "sexo": "Feminino",
+  "email": "laura.santa.cruz@ufms.br",
+  "cpf": "52998224725",
+  "senha": "Dlb_162626",
+  "senhaConfirmar": "Dlb_162626"
 }
