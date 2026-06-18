@@ -1,0 +1,20 @@
+{
+    "tituloProjeto": "Projeto Teste",
+    "tipoEvento": "Seminário",
+    "estado": "Mato Grosso do Sul",
+    "municipio": "Campo Grande",
+    "instituicao": "UFMS/Universidade Federal do Mato Grosso do Sul",
+    "unidadeExecutora": "FACOM/Faculdade de Computação",
+    "grandeArea": "Ciências Exatas e da Terra",
+    "area": "Ciência da Computação",
+    "subarea": "Sistemas de Computação",
+    "especialidade": "Software Básico",
+    "editalPergunta219": "Proposta de teste.",
+    "cep": "79083-564",
+    "numero": "123",
+    "nivelAcademico": "Especialização",
+    "editalPergunta222": "Pergunta 222.",
+    "quantidade": "1",
+    "duracao": "2",
+    "valorTotal": "77000"
+}
