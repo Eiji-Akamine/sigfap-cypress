@@ -1,0 +1,34 @@
+{
+    "dadosPessoais": {
+        "nome": "Laura Rodrigues Teste",
+        "sexo": "Feminino",
+        "dataNascimento": "15/04/1987",
+        "cpf": "52998224725",
+        "email": "laura.santa.cruz@ufms.br",
+        "pais": "Brasil",
+        "raca": "Branco(a)",
+        "telefoneCelular": "67999999999"
+    },
+    "endereco": {
+        "cep": "79002010",
+        "numero": "123",
+        "complemento": "Apto 101"
+    },
+    "dadosAcademicos": {
+        "siglaInstituicao": "UFMS/Universidade Federal de Mato Grosso do Sul",
+        "siglaUnidade": "FACOM/Faculdade de Computação",
+        "nivelAcademico": "Especialização",
+        "curriculoLattes": "https://lattes.cnpq.br/1234567890123456",
+        "linkedin": "https://www.linkedin.com/in/laura-rodrigues-teste"
+    },
+    "dadosProfissionais": {
+        "tipoVinculo": "CLT",
+        "inicioServico": "01/01/2020",
+        "regimeTrabalho": "Tempo Integral",
+        "funcao": "Desenvolvedora de Software",
+        "inicioFuncao": "01/01/2020"
+    },
+    "documentos": {
+        "documentosPessoais": "rg_laura_teste.pdf"
+    }
+}
